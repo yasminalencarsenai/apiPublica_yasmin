@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(185, 85, 85);
+}
+form div{
+    margin-bottom: 10px;
+}
+label{
+    display: inline-block;
+    width: 100px;
+}
+input[type="text"]{
+    padding: 5px;
+    width: 200px;
+}
